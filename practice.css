@@ -1,0 +1,29 @@
+.my-table img{
+  width: 250px;
+  height: 250px;
+  display: block;
+  border-radius: 10px;
+}
+.my-table{
+  max-width: 500px;
+  background-color: lightgrey;
+  padding: 15px;
+  box-shadow: 10px 10px 10px gray;
+  border-radius: 10px;
+}
+.btn{
+  padding: 5px 10px;
+  background-color: orchid;
+  color: white;
+  border-radius: 5px;
+  font-weight: bold;
+}
+.btn:hover{
+  background-color: turquoise;
+  color: white;
+}
+body{
+  display: flex;
+  justify-content: center;
+  background-color: antiquewhite;
+}
